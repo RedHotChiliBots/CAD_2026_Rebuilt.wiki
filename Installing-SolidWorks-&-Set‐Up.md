@@ -10,4 +10,4 @@
 1. First, before installing a new license of SolidWorks, the old license has to be uninstalled
     1. Open the Settings -> Apps -> Installed Apps 
     2. Navigate to the currently installed SolidWorks
-![Setting](https://drive.google.com/file/d/1LtUmCbNe0h2-rr3ooCZ-52iL5bsubjGM/view?usp=sharing)
+![Setting]()
