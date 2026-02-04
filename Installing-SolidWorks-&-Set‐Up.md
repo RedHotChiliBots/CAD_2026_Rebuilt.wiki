@@ -21,26 +21,60 @@
     11. Finally an window will open with the message, "The uninstall process is complete." Select OK <img width="608" height="389" alt="SW10" src="https://github.com/user-attachments/assets/bace9d80-bb42-4f33-a537-3b528984b467" />
     12. Now the new version of SolidWorks can be installed
 2. To install the new version of SolidWorks, _FIRST_ open the SolidWorksSetup.exe that was downloaded from the web browser <img width="358" height="70" alt="SW11" src="https://github.com/user-attachments/assets/c838d1ba-3276-4416-bc6f-7fbb77d286f9" />
-3. A WinZip Self-Extractor window will open, select UNZIP <img width="608" height="381" alt="SW12" src="https://github.com/user-attachments/assets/493b4df7-6e75-4b0d-92fc-21ce1aa9acdc" /> 
-4. A conformation window will open with the message "XX file(s) unzipped successfully", select OK <img width="266" height="165" alt="SW13" src="https://github.com/user-attachments/assets/3e854c43-9b43-4888-af7d-a5e24e3dea20" />
-5. If the checkbox "When done unzipping open: sldim\sldim.exe" was selected a user account control window will open after the previous ok, select YES <img width="666" height="599" alt="SW14" src="https://github.com/user-attachments/assets/b3fa47de-3cd2-429d-afaa-cc2b620127ce" />
+3. A WinZip Self-Extractor window will open, select UNZIP 
+<img width="608" height="381" alt="SW12" src="https://github.com/user-attachments/assets/493b4df7-6e75-4b0d-92fc-21ce1aa9acdc" /> 
+
+4. A conformation window will open with the message "XX file(s) unzipped successfully", select OK 
+<img width="266" height="165" alt="SW13" src="https://github.com/user-attachments/assets/3e854c43-9b43-4888-af7d-a5e24e3dea20" />
+
+5. If the checkbox "When done unzipping open: sldim\sldim.exe" was selected a user account control window will open after the previous ok, select YES
+<img width="666" height="599" alt="SW14" src="https://github.com/user-attachments/assets/b3fa47de-3cd2-429d-afaa-cc2b620127ce" />
+
 6. Next the SolidWorks Installation Manager will open 
 7. A welcome page will pop up asking about installation type, select INSTALL ON THIS COMPUTER <img width="826" height="721" alt="SW15" src="https://github.com/user-attachments/assets/5ba2f42b-0ddf-4f61-b52a-03e23e60e345" />
-8. Copy the 24 digit serial number that starts with 9020 from the email <img width="684" height="83" alt="SW16" src="https://github.com/user-attachments/assets/c810269b-5892-491e-b36b-9377365441f5" />
-9. Paste into the boxes on the Serial Number page, then select NEXT <img width="834" height="738" alt="SW17" src="https://github.com/user-attachments/assets/309632c2-a680-4072-948d-1849d419f69e" />
-10. The Summary page is next, under the Toolbox/Hole Wizard Options field, select CHANGE <img width="837" height="734" alt="SW18" src="https://github.com/user-attachments/assets/9a1417dc-fd45-40f1-88a4-14364000cbf1" />
-11. Because of the previous installation of SolidWorks there is already a toolbox folder, choose "Use an existing SOLIDWOKRS Toolbox <img width="835" height="737" alt="SW19" src="https://github.com/user-attachments/assets/bfd850d1-5bf7-4ff4-9454-a617241dc0ad" />
-12. Select BROWSE and Browse for "SOLIDWORKS Data" <img width="813" height="719" alt="SW20" src="https://github.com/user-attachments/assets/180baa02-aaa4-454f-9818-36a872e6d6fe" />
+8. Copy the 24 digit serial number that starts with 9020 from the email 
+<img width="684" height="83" alt="SW16" src="https://github.com/user-attachments/assets/c810269b-5892-491e-b36b-9377365441f5" />
+
+9. Paste into the boxes on the Serial Number page, then select NEXT 
+<img width="834" height="738" alt="SW17" src="https://github.com/user-attachments/assets/309632c2-a680-4072-948d-1849d419f69e" />
+
+10. The Summary page is next, under the Toolbox/Hole Wizard Options field, select CHANGE 
+<img width="837" height="734" alt="SW18" src="https://github.com/user-attachments/assets/9a1417dc-fd45-40f1-88a4-14364000cbf1" />
+
+11. Because of the previous installation of SolidWorks there is already a toolbox folder, choose "Use an existing SOLIDWOKRS Toolbox" 
+<img width="835" height="737" alt="SW19" src="https://github.com/user-attachments/assets/bfd850d1-5bf7-4ff4-9454-a617241dc0ad" />
+
+12. Select BROWSE and Browse for "SOLIDWORKS Data" 
+<img width="813" height="719" alt="SW20" src="https://github.com/user-attachments/assets/180baa02-aaa4-454f-9818-36a872e6d6fe" />
+
 13. Select SOLIDWORKS DATA folder from the file explorer window <img width="1293" height="719" alt="SW21" src="https://github.com/user-attachments/assets/2628ed0b-bb81-4713-a296-b10c2f9ef1c2" />
+
 14. Now back on the Toolbox/Hole Wizard Options window, select BACK TO SUMMARY
-NOTE: **DO NOT** select the checkbox asking about upgrading a copy of the previous tool box <img width="807" height="721" alt="SW22" src="https://github.com/user-attachments/assets/3558967e-108b-46f7-b7b7-0589c6a69282" />
-15. Finally select INSTALL NOW <img width="824" height="730" alt="SW23" src="https://github.com/user-attachments/assets/5d71f5a0-43e5-4727-9052-1dbc0f6bd1c5" />
-16. A window will pop up with the following warning "Waring: The folder specified already exists (C:\SOLIDWORKS Data)", select YES <img width="822" height="730" alt="SW24" src="https://github.com/user-attachments/assets/4b14d89b-ede7-446c-bdde-805c43813d03" />
-17. The installation manager with then show a installation progress bar <img width="809" height="474" alt="SW25" src="https://github.com/user-attachments/assets/e1ad4346-1e65-413c-ae69-1c3d2b8aef85" />
-18. The installation manager will show a Installation Is Complete window, select FINISH, SolidWorks is now installed on the device <img width="820" height="724" alt="SW26" src="https://github.com/user-attachments/assets/deaadc88-b04a-49cb-b86d-87cee60fa39f" />
-19. When SolidWorks is _FIRST_ open on the device a SOLIDWORKS Product Activation window will open, choose "I want to activate my SOLIDWORKS product now" then select NEXT <img width="767" height="729" alt="SW27" src="https://github.com/user-attachments/assets/884a7221-8af3-4a58-acfc-aeb0b87db0e6" />
-20. The Activate/Deactivate window will show the products that are being activated, select NEXT <img width="773" height="737" alt="SW28" src="https://github.com/user-attachments/assets/80fce14c-b64e-4554-ad31-c03423a22079" />
-21. An Activation/Reactivation Successful window will show all of the products, select FINISH <img width="768" height="729" alt="SW29" src="https://github.com/user-attachments/assets/bb29c60b-d916-4dfe-b504-d3e2485b85a9" />
+
+NOTE: **DO NOT** select the checkbox asking about upgrading a copy of the previous tool box 
+<img width="807" height="721" alt="SW22" src="https://github.com/user-attachments/assets/3558967e-108b-46f7-b7b7-0589c6a69282" />
+
+15. Finally select INSTALL NOW 
+<img width="824" height="730" alt="SW23" src="https://github.com/user-attachments/assets/5d71f5a0-43e5-4727-9052-1dbc0f6bd1c5" />
+
+16. A window will pop up with the following warning "Waring: The folder specified already exists (C:\SOLIDWORKS Data)", select YES 
+<img width="822" height="730" alt="SW24" src="https://github.com/user-attachments/assets/4b14d89b-ede7-446c-bdde-805c43813d03" />
+
+17. The installation manager with then show a installation progress bar 
+<img width="809" height="474" alt="SW25" src="https://github.com/user-attachments/assets/e1ad4346-1e65-413c-ae69-1c3d2b8aef85" />
+
+18. The installation manager will show a Installation Is Complete window, select FINISH, SolidWorks is now installed on the device 
+<img width="820" height="724" alt="SW26" src="https://github.com/user-attachments/assets/deaadc88-b04a-49cb-b86d-87cee60fa39f" />
+
+19. When SolidWorks is _FIRST_ open on the device a SOLIDWORKS Product Activation window will open, choose "I want to activate my SOLIDWORKS product now" then select NEXT 
+<img width="767" height="729" alt="SW27" src="https://github.com/user-attachments/assets/884a7221-8af3-4a58-acfc-aeb0b87db0e6" />
+
+20. The Activate/Deactivate window will show the products that are being activated, select NEXT 
+<img width="773" height="737" alt="SW28" src="https://github.com/user-attachments/assets/80fce14c-b64e-4554-ad31-c03423a22079" />
+
+21. An Activation/Reactivation Successful window will show all of the products, select FINISH 
+<img width="768" height="729" alt="SW29" src="https://github.com/user-attachments/assets/bb29c60b-d916-4dfe-b504-d3e2485b85a9" />
+
 22. Congratulations SolidWorks is now officially installed!
 
 
